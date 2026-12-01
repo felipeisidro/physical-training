@@ -1,0 +1,9 @@
+PHYSICAL TRAINING v0.1 — prototipo de uso familiar
+
+PRUEBA: abre Physical_Training_demo.html en un navegador de ordenador. El archivo incluye todo lo necesario para la demostración, sin internet. Algunos navegadores móviles bloquean HTML local o su almacenamiento; en ese caso usa la versión publicada.
+
+INSTALACIÓN COMO PWA: publica todos los archivos de este ZIP juntos en un alojamiento estático HTTPS (por ejemplo GitHub Pages con repositorio público si se usa su modalidad gratuita). No subas archivos de rutinas ni copias de seguridad al repositorio. Abre la URL en el móvil y usa Añadir a pantalla de inicio / Instalar aplicación, si el navegador lo permite. Después de la primera carga completa, el service worker está diseñado para guardar los recursos para uso sin conexión. La instalación y el modo sin conexión todavía deben verificarse en el dispositivo final.
+
+USO: Rutinas > Nueva (o Cargar rutina de ejemplo) > Añadir ejercicio > editar dosis > Guardar rutina > Entrenar. Registrar serie inicia la recuperación. Finalizar sesión guarda el historial. Ajustes > Exportar copia / Importar archivo. Exportar una rutina permite enviarla a otra persona sin transferir el historial. No hay sincronización automática.
+
+LIMITACIONES: mapas anatómicos esquemáticos provisionales; la sentadilla incluye una muestra ilustrada. Las indicaciones y los grupos musculares requieren revisión profesional antes de una versión definitiva. El descanso puede no avisar con pantalla bloqueada. Los datos se almacenan localmente y pueden perderse al borrar los datos del navegador. La rutina de ejemplo es solo una demostración, no una prescripción individualizada. El prototipo no contiene servicios ni dependencias de pago.
