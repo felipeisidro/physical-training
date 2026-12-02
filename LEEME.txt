@@ -1,4 +1,4 @@
-PHYSICAL TRAINING v0.2 — prototipo de uso familiar
+PHYSICAL TRAINING v0.3 — prototipo de uso familiar
 
 PRUEBA: sirve esta carpeta mediante un servidor HTTP local o publica sus archivos en GitHub Pages. Abre index.html a través de esa dirección. Abrir el archivo directamente no permite probar la PWA.
 
@@ -6,4 +6,4 @@ INSTALACIÓN COMO PWA: publica todos los archivos de este ZIP juntos en un aloja
 
 USO: Rutinas > Nueva (o Cargar rutina de ejemplo) > Añadir ejercicio > editar dosis > Guardar rutina > Entrenar. Registrar serie inicia la recuperación. Finalizar sesión guarda el historial. Ajustes > Exportar copia / Importar archivo. Exportar una rutina permite enviarla a otra persona sin transferir el historial. No hay sincronización automática.
 
-LIMITACIONES: se incluyen ilustraciones de sentadilla y cinco ejercicios de máquinas/poleas; el resto conserva mapas provisionales. Curl femoral sentado y jalón al pecho están pendientes de corrección gráfica (ver ILUSTRACIONES.md). Las indicaciones y los grupos musculares requieren revisión profesional antes de una versión definitiva. El descanso puede no avisar con pantalla bloqueada. Los datos se almacenan localmente y pueden perderse al borrar los datos del navegador. La rutina de ejemplo es solo una demostración, no una prescripción individualizada. El prototipo no contiene servicios ni dependencias de pago.
+LIMITACIONES: se incluyen ilustraciones de los 57 ejercicios. La revisión de los dibujos es visual y no certifica el mecanismo de un modelo comercial (ver ILUSTRACIONES-V03.txt). Las indicaciones y los grupos musculares requieren revisión profesional antes de una versión definitiva. El descanso puede no avisar con pantalla bloqueada. Los datos se almacenan localmente y pueden perderse al borrar los datos del navegador. La rutina de ejemplo es solo una demostración, no una prescripción individualizada. El prototipo no contiene servicios ni dependencias de pago.
