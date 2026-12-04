@@ -267,3 +267,27 @@ dialog form label { margin-top: 16px; }
   button, .nav button.active, .next-set { border: 2px solid ButtonText; }
   progress { forced-color-adjust: auto; }
 }
+
+/* Muscle-first browsing, shared by catalog and routine picker. */
+.group-hint { color:var(--muted); font-size:12px; margin:4px 0 16px; }
+.muscle-section { background:var(--surface); border:1px solid var(--line); border-radius:18px; margin:12px 0; overflow:hidden; }
+.muscle-section > summary { display:flex; align-items:center; gap:12px; min-height:64px; padding:16px 18px; color:var(--ink); list-style:none; }
+.muscle-section > summary::-webkit-details-marker { display:none; }
+.muscle-section > summary::after { content:'+'; margin-left:4px; font-size:24px; line-height:1; font-weight:400; }
+.muscle-section[open] > summary::after { content:'−'; }
+.muscle-section[open] > summary { border-bottom:1px solid var(--line); }
+.muscle-name { flex:1; font-size:17px; font-weight:750; }
+.group-count { color:var(--muted); font-size:12px; font-weight:500; font-variant-numeric:tabular-nums; white-space:nowrap; }
+.muscle-items { padding:16px; background:var(--bg); }
+.muscle-section > summary:focus-visible { outline-offset:-4px; border-radius:16px; }
+.picker-filter { margin-top:14px; }
+.picker-status { font-size:13px; color:var(--muted); min-height:20px; margin:12px 0; }
+.picker-group-items { padding:0 16px; }
+.picker-exercise { display:flex; align-items:center; gap:12px; padding:16px 0; border-bottom:1px solid var(--line); }
+.picker-exercise:last-child { border-bottom:0; }
+.picker-exercise small { display:block; margin-top:4px; }
+.picker-exercise button { flex-shrink:0; min-width:80px; }
+.added-badge { display:block; font-size:12px; color:var(--done-ink); margin-top:5px; }
+.picker-footer { position:sticky; bottom:-22px; background:var(--surface); padding:14px 0; border-top:1px solid var(--line); margin-top:18px; }
+.picker-footer button { width:100%; }
+@media(max-width:600px){.muscle-items{padding:10px}.muscle-section>summary{padding:14px}.muscle-name{font-size:16px}.picker-footer{bottom:-18px}.picker-exercise .grow{min-width:0}.picker-exercise b{overflow-wrap:anywhere}}
